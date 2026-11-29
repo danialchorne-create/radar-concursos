@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T10:51:46.819217+00:00",
+  "updated_at": "2026-11-29T22:45:16.965232+00:00",
   "note": "Fontes oficiais e bancas. As vagas em destaque passaram por validação automatizada; confira edital, cargo, salário, lotação e disponibilidade antes de se inscrever. A coleta não é exaustiva.",
   "items": [],
   "review": [
@@ -19,13 +19,30 @@
       "edital_url": null,
       "registration_url": null,
       "published": "2026-11-29"
+    },
+    {
+      "id": "35a074eff970b232",
+      "title": "Fundação Santo André abre concurso para analista administrativo acadêmico com 1 vaga - Qconcursos Folha Dirigida",
+      "organizer": "news.google.com",
+      "area": "Geral nível superior",
+      "salary": null,
+      "deadline": null,
+      "location": "Santo André",
+      "location_status": "uncertain",
+      "status": "revisao",
+      "reason": "Notícia/portal de divulgação: conferir edital, inscrições, cargo, salário acima de R$ 15 mil e lotação. Valor salarial divulgado na notícia ainda exige conferência no edital.",
+      "summary": "Fundação Santo André abre concurso para analista administrativo acadêmico com 1 vaga Qconcursos Folha Dirigida",
+      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaHdMTU5yVk1GZ1ZodFRzNUJEOEFQVnJTRVNnMFpKb3Q4Q0tBRG1tMHFmWWx4ZnZDUk1CNDhGYzVlbVhfYnZoeGpmTGotRUU5Rk1ZZ1V6RXNJRmgwb1duY2phYW1KTmt0QTZkNXlraVl3X0Z4LVlXcFREeVlXX1FfSng4bHB1QTR4R25LTnZTUDFlbGpMaFhBanUwVGEySUktaUk1Rm9LR3l0TkIxM0FyM3pTeENCZw?oc=5",
+      "edital_url": null,
+      "registration_url": null,
+      "published": "2026-11-29"
     }
   ],
   "stats": {
     "links_oficiais_analisados": 240,
-    "noticias_triadas": 1,
+    "noticias_triadas": 2,
     "destaques": 0,
-    "revisao": 1,
+    "revisao": 2,
     "descartados": 240,
     "falhas": 7
   },
@@ -39,14 +56,14 @@
     "FCC - inscrições abertas: SSLError"
   ],
   "news_diagnostic": {
-    "rss_items": 425,
+    "rss_items": 419,
     "sample_titles": [
       "HCFMRP - USP abre concurso público para médico na área de alergia e imunologia - PCI Concursos",
       "Polícia Militar de SP abre 2 mil vagas para soldado; saiba tudo sobre o concurso público - agenciasp.sp.gov.br",
       "Praia Grande abre concurso público com salários de até R$ 7,2 mil; confira - G1",
+      "Pilar do Sul - SP abre concurso com 5 vagas - Monster Concursos",
       "Prefeitura de Corumbataí SP abre concurso com 13 vagas e cadastro de reserva - Qconcursos Folha Dirigida",
-      "Concurso Prefeitura de Guaratinguetá-SP 2026 abre mais de 100 vagas - Ache Concursos",
-      "Concurso Jandira Saúde SP: inscrições estão abertas! - Estratégia Concursos"
+      "Concurso Prefeitura de Guaratinguetá-SP 2026 abre mais de 100 vagas - Ache Concursos"
     ]
   },
   "diagnostico_descartes": {
