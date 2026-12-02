@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T23:42:14.198824+00:00",
+  "updated_at": "2026-12-02T12:10:47.649646+00:00",
   "note": "Fontes oficiais e bancas. As vagas em destaque passaram por validação automatizada; confira edital, cargo, salário, lotação e disponibilidade antes de se inscrever. A coleta não é exaustiva.",
   "items": [],
   "review": [
@@ -18,14 +18,31 @@
       "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPLVRJRDRhaVV0MWNjWUFoVEhfZ0FNN1g0YzBaRm9pM2VROFJMOUdPRFRQYUFnOHBfVnluSzVxZDVXZWJlVkVhaXJTcVN3UzZRYmVSN0c5VEQxRW9VMUUwb1k3SDJ0WUZDX2Z2alhKWWdzbG1CaEpQQkVka3cwUzlGOE1EelFlUjFHSTNlQ0RzR05HU00zLVBxV08zX1k4N1hWSzNZdFdZS0FWcm4zZG45UUh0eXp3N09v?oc=5",
       "edital_url": null,
       "registration_url": null,
-      "published": "2026-12-01"
+      "published": "2026-12-02"
+    },
+    {
+      "id": "35a074eff970b232",
+      "title": "Fundação Santo André abre concurso para analista administrativo acadêmico com 1 vaga - Qconcursos Folha Dirigida",
+      "organizer": "news.google.com",
+      "area": "Geral nível superior",
+      "salary": null,
+      "deadline": null,
+      "location": "Santo André",
+      "location_status": "uncertain",
+      "status": "revisao",
+      "reason": "Notícia/portal de divulgação: conferir edital, inscrições, cargo, salário acima de R$ 15 mil e lotação. Valor salarial divulgado na notícia ainda exige conferência no edital.",
+      "summary": "Fundação Santo André abre concurso para analista administrativo acadêmico com 1 vaga Qconcursos Folha Dirigida",
+      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaHdMTU5yVk1GZ1ZodFRzNUJEOEFQVnJTRVNnMFpKb3Q4Q0tBRG1tMHFmWWx4ZnZDUk1CNDhGYzVlbVhfYnZoeGpmTGotRUU5Rk1ZZ1V6RXNJRmgwb1duY2phYW1KTmt0QTZkNXlraVl3X0Z4LVlXcFREeVlXX1FfSng4bHB1QTR4R25LTnZTUDFlbGpMaFhBanUwVGEySUktaUk1Rm9LR3l0TkIxM0FyM3pTeENCZw?oc=5",
+      "edital_url": null,
+      "registration_url": null,
+      "published": "2026-12-02"
     }
   ],
   "stats": {
     "links_oficiais_analisados": 240,
-    "noticias_triadas": 1,
+    "noticias_triadas": 2,
     "destaques": 0,
-    "revisao": 1,
+    "revisao": 2,
     "descartados": 240,
     "falhas": 7
   },
@@ -39,19 +56,19 @@
     "FCC - inscrições abertas: SSLError"
   ],
   "news_diagnostic": {
-    "rss_items": 431,
+    "rss_items": 422,
     "sample_titles": [
       "Concursos Saúde 2026: vagas previstas e remunerações atrativas! - Blog Gran Cursos Online",
       "HCFMRP - USP abre concurso público para médico na área de alergia e imunologia - PCI Concursos",
-      "Polícia Militar de SP abre 2 mil vagas para soldado; saiba tudo sobre o concurso público - agenciasp.sp.gov.br",
       "Praia Grande abre concurso público com salários de até R$ 7,2 mil; confira - G1",
-      "Pilar do Sul - SP abre concurso com 5 vagas - Monster Concursos",
-      "Prefeitura de Corumbataí SP abre concurso com 13 vagas e cadastro de reserva - Qconcursos Folha Dirigida"
+      "Polícia Militar de SP abre 2 mil vagas para soldado; saiba tudo sobre o concurso público - agenciasp.sp.gov.br",
+      "Prefeitura de Corumbataí SP abre concurso com 13 vagas e cadastro de reserva - Qconcursos Folha Dirigida",
+      "Pilar do Sul - SP abre concurso com 5 vagas - Monster Concursos"
     ]
   },
   "diagnostico_descartes": {
-    "cargo_nao_identificado": 138,
-    "sem_contexto_de_concurso_ou_resultado": 80,
+    "cargo_nao_identificado": 140,
+    "sem_contexto_de_concurso_ou_resultado": 78,
     "prazo_de_inscricao_nao_identificado": 22
   },
   "limitations": [
