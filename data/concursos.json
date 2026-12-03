@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T12:18:35.557187+00:00",
+  "updated_at": "2026-12-03T23:43:32.310992+00:00",
   "note": "Fontes oficiais e bancas. As vagas em destaque passaram por validação automatizada; confira edital, cargo, salário, lotação e disponibilidade antes de se inscrever. A coleta não é exaustiva.",
   "items": [],
   "review": [
@@ -44,7 +44,7 @@
     "destaques": 0,
     "revisao": 2,
     "descartados": 240,
-    "falhas": 9
+    "falhas": 7
   },
   "source_errors": [
     "Vunesp - Direito: HTTPError",
@@ -53,19 +53,17 @@
     "Vunesp - São Paulo: HTTPError",
     "Vunesp - Guarulhos: HTTPError",
     "Vunesp - Osasco: HTTPError",
-    "FCC - inscrições abertas: SSLError",
-    "Notícias: HTTPError",
-    "Notícias: HTTPError"
+    "FCC - inscrições abertas: SSLError"
   ],
   "news_diagnostic": {
-    "rss_items": 424,
+    "rss_items": 454,
     "sample_titles": [
-      "Concursos 2026: mais de 147,7 mil vagas em editais previstos - Blog Gran Cursos Online",
-      "Concursos 2027: confira desde já as oportunidades previstas! - Estratégia Concursos",
-      "Câmara de Tambaú-SP lança concurso público; veja edital - Ache Concursos",
-      "Concurso PGM Jundiaí SP: saiu resultado da prova objetiva - Magistrar",
-      "Câmara Municipal de Petrolina abre concurso com 17 vagas imediatas e cadastro de reserva - G1",
-      "SAAE de Águas de Lindóia - SP abre concurso com salários de até R$ 6.112,00 - PCI Concursos"
+      "Concursos Saúde 2026: vagas previstas e remunerações atrativas! - Blog Gran Cursos Online",
+      "HCFMRP - USP abre concurso público para médico na área de alergia e imunologia - PCI Concursos",
+      "Praia Grande abre concurso público com salários de até R$ 7,2 mil; confira - G1",
+      "Prefeitura de Corumbataí SP abre concurso com 13 vagas e cadastro de reserva - Qconcursos Folha Dirigida",
+      "Pilar do Sul - SP abre concurso com 5 vagas - Monster Concursos",
+      "Concurso Prefeitura de Guaratinguetá-SP 2026 abre mais de 100 vagas - Ache Concursos"
     ]
   },
   "diagnostico_descartes": {
