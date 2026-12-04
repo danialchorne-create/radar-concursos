@@ -1,48 +1,13 @@
 {
-  "updated_at": "2026-12-03T23:43:32.310992+00:00",
+  "updated_at": "2026-12-04T10:57:37.173709+00:00",
   "note": "Fontes oficiais e bancas. As vagas em destaque passaram por validação automatizada; confira edital, cargo, salário, lotação e disponibilidade antes de se inscrever. A coleta não é exaustiva.",
   "items": [],
-  "review": [
-    {
-      "id": "981fd11870546c10",
-      "title": "Fundação Santo André - SP abre concurso para Analista Administrativo Acadêmico - PCI Concursos",
-      "organizer": "news.google.com",
-      "area": "Geral nível superior",
-      "salary": null,
-      "deadline": null,
-      "location": "Santo André",
-      "location_status": "uncertain",
-      "status": "revisao",
-      "reason": "Notícia/portal de divulgação: conferir edital, inscrições, cargo, salário acima de R$ 15 mil e lotação. Valor salarial divulgado na notícia ainda exige conferência no edital.",
-      "summary": "Fundação Santo André - SP abre concurso para Analista Administrativo Acadêmico PCI Concursos",
-      "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPLVRJRDRhaVV0MWNjWUFoVEhfZ0FNN1g0YzBaRm9pM2VROFJMOUdPRFRQYUFnOHBfVnluSzVxZDVXZWJlVkVhaXJTcVN3UzZRYmVSN0c5VEQxRW9VMUUwb1k3SDJ0WUZDX2Z2alhKWWdzbG1CaEpQQkVka3cwUzlGOE1EelFlUjFHSTNlQ0RzR05HU00zLVBxV08zX1k4N1hWSzNZdFdZS0FWcm4zZG45UUh0eXp3N09v?oc=5",
-      "edital_url": null,
-      "registration_url": null,
-      "published": "2026-12-03"
-    },
-    {
-      "id": "35a074eff970b232",
-      "title": "Fundação Santo André abre concurso para analista administrativo acadêmico com 1 vaga - Qconcursos Folha Dirigida",
-      "organizer": "news.google.com",
-      "area": "Geral nível superior",
-      "salary": null,
-      "deadline": null,
-      "location": "Santo André",
-      "location_status": "uncertain",
-      "status": "revisao",
-      "reason": "Notícia/portal de divulgação: conferir edital, inscrições, cargo, salário acima de R$ 15 mil e lotação. Valor salarial divulgado na notícia ainda exige conferência no edital.",
-      "summary": "Fundação Santo André abre concurso para analista administrativo acadêmico com 1 vaga Qconcursos Folha Dirigida",
-      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaHdMTU5yVk1GZ1ZodFRzNUJEOEFQVnJTRVNnMFpKb3Q4Q0tBRG1tMHFmWWx4ZnZDUk1CNDhGYzVlbVhfYnZoeGpmTGotRUU5Rk1ZZ1V6RXNJRmgwb1duY2phYW1KTmt0QTZkNXlraVl3X0Z4LVlXcFREeVlXX1FfSng4bHB1QTR4R25LTnZTUDFlbGpMaFhBanUwVGEySUktaUk1Rm9LR3l0TkIxM0FyM3pTeENCZw?oc=5",
-      "edital_url": null,
-      "registration_url": null,
-      "published": "2026-12-03"
-    }
-  ],
+  "review": [],
   "stats": {
     "links_oficiais_analisados": 240,
-    "noticias_triadas": 2,
+    "noticias_triadas": 0,
     "destaques": 0,
-    "revisao": 2,
+    "revisao": 0,
     "descartados": 240,
     "falhas": 7
   },
@@ -56,7 +21,7 @@
     "FCC - inscrições abertas: SSLError"
   ],
   "news_diagnostic": {
-    "rss_items": 454,
+    "rss_items": 426,
     "sample_titles": [
       "Concursos Saúde 2026: vagas previstas e remunerações atrativas! - Blog Gran Cursos Online",
       "HCFMRP - USP abre concurso público para médico na área de alergia e imunologia - PCI Concursos",
