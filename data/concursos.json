@@ -1,13 +1,31 @@
 {
-  "updated_at": "2026-12-04T22:53:33.786373+00:00",
+  "updated_at": "2026-12-05T10:54:11.484328+00:00",
   "note": "Fontes oficiais e bancas. As vagas em destaque passaram por validação automatizada; confira edital, cargo, salário, lotação e disponibilidade antes de se inscrever. A coleta não é exaustiva.",
   "items": [],
-  "review": [],
+  "review": [
+    {
+      "id": "c15d16107ecd9623",
+      "title": "Prefeitura Municipal de Porto Mauá RS abre concurso para médico veterinário - Qconcursos Folha Dirigida",
+      "organizer": "news.google.com",
+      "area": "Medicina",
+      "salary": null,
+      "deadline": null,
+      "location": "Mauá",
+      "location_status": "uncertain",
+      "status": "revisao",
+      "reason": "Notícia/portal de divulgação: conferir edital, inscrições, cargo, salário acima de R$ 15 mil e lotação. Valor salarial divulgado na notícia ainda exige conferência no edital.",
+      "summary": "Prefeitura Municipal de Porto Mauá RS abre concurso para médico veterinário Qconcursos Folha Dirigida",
+      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQakJ0SjY5c2VhRU1aQTdPNEtIVEQ1VHhvVFdYU2lSSF9vLWtvdWhvd2NzSlBfZElBakNidWZYX3FkZEczckcyRW5DTmxqaGRxNmVTUTN0V2FVS19HbWt1XzVVUnNFazRSWlk3VHFzM2dvZEZWbDRTeWNsQlE4NXFvdTdJaFdaT0dMSFZhVVphRmhNUVRaWUYxNlBidHJWNlVhb3BnUU1GNEVFQQ?oc=5",
+      "edital_url": null,
+      "registration_url": null,
+      "published": "2026-12-05"
+    }
+  ],
   "stats": {
     "links_oficiais_analisados": 240,
-    "noticias_triadas": 0,
+    "noticias_triadas": 1,
     "destaques": 0,
-    "revisao": 0,
+    "revisao": 1,
     "descartados": 240,
     "falhas": 7
   },
@@ -21,19 +39,19 @@
     "FCC - inscrições abertas: SSLError"
   ],
   "news_diagnostic": {
-    "rss_items": 524,
+    "rss_items": 510,
     "sample_titles": [
       "Concursos Saúde 2026: vagas previstas e remunerações atrativas! - Blog Gran Cursos Online",
-      "HCFMRP - USP abre concurso público para médico na área de alergia e imunologia - PCI Concursos",
+      "Prefeitura de Santana de Parnaíba - SP abre seleção para médicos - PCI Concursos",
       "Praia Grande abre concurso público com salários de até R$ 7,2 mil; confira - G1",
       "Pilar do Sul - SP abre concurso com 5 vagas - Monster Concursos",
-      "Concurso Prefeitura de Guaratinguetá-SP 2026 abre mais de 100 vagas - Ache Concursos",
-      "Polícia Militar de SP abre 2 mil vagas para soldado; saiba tudo sobre o concurso público - agenciasp.sp.gov.br"
+      "Polícia Militar de SP abre 2 mil vagas para soldado; saiba tudo sobre o concurso público - agenciasp.sp.gov.br",
+      "Concurso Jandira Saúde SP: inscrições estão abertas! - Estratégia Concursos"
     ]
   },
   "diagnostico_descartes": {
-    "cargo_nao_identificado": 137,
     "sem_contexto_de_concurso_ou_resultado": 79,
+    "cargo_nao_identificado": 137,
     "prazo_de_inscricao_nao_identificado": 24
   },
   "limitations": [
