@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T10:54:11.484328+00:00",
+  "updated_at": "2026-12-05T22:44:09.650785+00:00",
   "note": "Fontes oficiais e bancas. As vagas em destaque passaram por validação automatizada; confira edital, cargo, salário, lotação e disponibilidade antes de se inscrever. A coleta não é exaustiva.",
   "items": [],
   "review": [
@@ -39,7 +39,7 @@
     "FCC - inscrições abertas: SSLError"
   ],
   "news_diagnostic": {
-    "rss_items": 510,
+    "rss_items": 521,
     "sample_titles": [
       "Concursos Saúde 2026: vagas previstas e remunerações atrativas! - Blog Gran Cursos Online",
       "Prefeitura de Santana de Parnaíba - SP abre seleção para médicos - PCI Concursos",
@@ -50,8 +50,8 @@
     ]
   },
   "diagnostico_descartes": {
-    "sem_contexto_de_concurso_ou_resultado": 79,
     "cargo_nao_identificado": 137,
+    "sem_contexto_de_concurso_ou_resultado": 79,
     "prazo_de_inscricao_nao_identificado": 24
   },
   "limitations": [
