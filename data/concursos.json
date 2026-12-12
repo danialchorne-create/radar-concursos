@@ -1,15 +1,33 @@
 {
-  "updated_at": "2026-12-10T23:16:26.956256+00:00",
+  "updated_at": "2026-12-12T03:09:28.596347+00:00",
   "note": "Fontes oficiais e bancas. As vagas em destaque passaram por validação automatizada; confira edital, cargo, salário, lotação e disponibilidade antes de se inscrever. A coleta não é exaustiva.",
   "items": [],
-  "review": [],
+  "review": [
+    {
+      "id": "c15d16107ecd9623",
+      "title": "Prefeitura Municipal de Porto Mauá RS abre concurso para médico veterinário - Qconcursos Folha Dirigida",
+      "organizer": "news.google.com",
+      "area": "Medicina",
+      "salary": null,
+      "deadline": null,
+      "location": "Mauá",
+      "location_status": "uncertain",
+      "status": "revisao",
+      "reason": "Notícia/portal de divulgação: conferir edital, inscrições, cargo, salário acima de R$ 15 mil e lotação. Valor salarial divulgado na notícia ainda exige conferência no edital.",
+      "summary": "Prefeitura Municipal de Porto Mauá RS abre concurso para médico veterinário Qconcursos Folha Dirigida",
+      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQakJ0SjY5c2VhRU1aQTdPNEtIVEQ1VHhvVFdYU2lSSF9vLWtvdWhvd2NzSlBfZElBakNidWZYX3FkZEczckcyRW5DTmxqaGRxNmVTUTN0V2FVS19HbWt1XzVVUnNFazRSWlk3VHFzM2dvZEZWbDRTeWNsQlE4NXFvdTdJaFdaT0dMSFZhVVphRmhNUVRaWUYxNlBidHJWNlVhb3BnUU1GNEVFQQ?oc=5",
+      "edital_url": null,
+      "registration_url": null,
+      "published": "2026-12-12"
+    }
+  ],
   "stats": {
     "links_oficiais_analisados": 240,
-    "noticias_triadas": 0,
+    "noticias_triadas": 1,
     "destaques": 0,
-    "revisao": 0,
+    "revisao": 1,
     "descartados": 240,
-    "falhas": 10
+    "falhas": 7
   },
   "source_errors": [
     "Vunesp - Direito: HTTPError",
@@ -18,26 +36,23 @@
     "Vunesp - São Paulo: HTTPError",
     "Vunesp - Guarulhos: HTTPError",
     "Vunesp - Osasco: HTTPError",
-    "FCC - inscrições abertas: SSLError",
-    "Notícias: HTTPError",
-    "Notícias: HTTPError",
-    "Notícias: HTTPError"
+    "FCC - inscrições abertas: SSLError"
   ],
   "news_diagnostic": {
-    "rss_items": 455,
+    "rss_items": 524,
     "sample_titles": [
+      "Concursos Saúde 2026: vagas previstas e remunerações atrativas! - Blog Gran Cursos Online",
       "Praia Grande abre concurso público com salários de até R$ 7,2 mil; confira - G1",
-      "Prefeitura de Santana de Parnaíba - SP abre seleção para médicos - PCI Concursos",
       "Concurso Pref. Osasco: inscrições abertas com 107 vagas - Monster Concursos",
       "Concurso HCRP USP: inscrições encerradas - Estratégia Concursos",
-      "Prefeitura de Corumbataí SP abre concurso com 13 vagas e cadastro de reserva - Qconcursos Folha Dirigida",
-      "Concurso da PM de SP: inscrição para 2 mil vagas vai até 22 de dezembro; pedidos de isenção ou redução de taxa devem ser feitos at"
+      "Prefeitura de Praia Grande - SP abre concurso público para diversos cargos - PCI Concursos",
+      "Concurso Prefeitura de Praia Grande-SP 2026 é aberto para todos os níveis - Ache Concursos"
     ]
   },
   "diagnostico_descartes": {
-    "cargo_nao_identificado": 138,
+    "cargo_nao_identificado": 139,
     "sem_contexto_de_concurso_ou_resultado": 78,
-    "prazo_de_inscricao_nao_identificado": 24
+    "prazo_de_inscricao_nao_identificado": 23
   },
   "limitations": [
     "Automação de triagem; a aprovação depende de leitura do edital.",
