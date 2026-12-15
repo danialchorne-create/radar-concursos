@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T01:42:17.313123+00:00",
+  "updated_at": "2026-12-15T07:30:08.859405+00:00",
   "note": "Fontes oficiais e bancas. As vagas em destaque passaram por validação automatizada; confira edital, cargo, salário, lotação e disponibilidade antes de se inscrever. A coleta não é exaustiva.",
   "items": [],
   "review": [
@@ -18,7 +18,7 @@
       "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQakJ0SjY5c2VhRU1aQTdPNEtIVEQ1VHhvVFdYU2lSSF9vLWtvdWhvd2NzSlBfZElBakNidWZYX3FkZEczckcyRW5DTmxqaGRxNmVTUTN0V2FVS19HbWt1XzVVUnNFazRSWlk3VHFzM2dvZEZWbDRTeWNsQlE4NXFvdTdJaFdaT0dMSFZhVVphRmhNUVRaWUYxNlBidHJWNlVhb3BnUU1GNEVFQQ?oc=5",
       "edital_url": null,
       "registration_url": null,
-      "published": "2026-12-13"
+      "published": "2026-12-15"
     }
   ],
   "stats": {
@@ -27,7 +27,7 @@
     "destaques": 0,
     "revisao": 1,
     "descartados": 240,
-    "falhas": 7
+    "falhas": 9
   },
   "source_errors": [
     "Vunesp - Direito: HTTPError",
@@ -36,23 +36,25 @@
     "Vunesp - São Paulo: HTTPError",
     "Vunesp - Guarulhos: HTTPError",
     "Vunesp - Osasco: HTTPError",
-    "FCC - inscrições abertas: SSLError"
+    "FCC - inscrições abertas: SSLError",
+    "Notícias: HTTPError",
+    "Notícias: HTTPError"
   ],
   "news_diagnostic": {
-    "rss_items": 511,
+    "rss_items": 486,
     "sample_titles": [
-      "Concursos Saúde 2026: vagas previstas e remunerações atrativas! - Blog Gran Cursos Online",
+      "Concursos SP - Concursos abertos em São Paulo 2026 - Ache Concursos",
+      "Concurso Jandira Saúde SP: inscrições estão abertas! - Estratégia Concursos",
       "Praia Grande abre concurso público com salários de até R$ 7,2 mil; confira - G1",
-      "Concurso Pref. Osasco: inscrições abertas com 107 vagas - Monster Concursos",
-      "Prefeitura de Pilar do Sul - SP abre concurso público com salários de até R$ 6.593,75 - PCI Concursos",
-      "Concurso Prefeitura de Praia Grande-SP 2026 é aberto para todos os níveis - Ache Concursos",
-      "Concurso HCRP USP: inscrições encerradas - Estratégia Concursos"
+      "Concursos Saúde 2026: vagas previstas e remunerações atrativas! - Blog Gran Cursos Online",
+      "Prefeitura de Praia Grande - SP abre concurso público para diversos cargos - PCI Concursos",
+      "Pilar do Sul - SP abre concurso com 5 vagas - Monster Concursos"
     ]
   },
   "diagnostico_descartes": {
-    "cargo_nao_identificado": 139,
-    "sem_contexto_de_concurso_ou_resultado": 79,
-    "prazo_de_inscricao_nao_identificado": 22
+    "cargo_nao_identificado": 140,
+    "sem_contexto_de_concurso_ou_resultado": 78,
+    "lotacao_sem_cidade_permitida": 22
   },
   "limitations": [
     "Automação de triagem; a aprovação depende de leitura do edital.",
