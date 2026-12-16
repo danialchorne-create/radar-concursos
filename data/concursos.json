@@ -1,31 +1,13 @@
 {
-  "updated_at": "2026-12-15T07:30:08.859405+00:00",
+  "updated_at": "2026-12-16T04:43:13.188911+00:00",
   "note": "Fontes oficiais e bancas. As vagas em destaque passaram por validação automatizada; confira edital, cargo, salário, lotação e disponibilidade antes de se inscrever. A coleta não é exaustiva.",
   "items": [],
-  "review": [
-    {
-      "id": "c15d16107ecd9623",
-      "title": "Prefeitura Municipal de Porto Mauá RS abre concurso para médico veterinário - Qconcursos Folha Dirigida",
-      "organizer": "news.google.com",
-      "area": "Medicina",
-      "salary": null,
-      "deadline": null,
-      "location": "Mauá",
-      "location_status": "uncertain",
-      "status": "revisao",
-      "reason": "Notícia/portal de divulgação: conferir edital, inscrições, cargo, salário acima de R$ 15 mil e lotação. Valor salarial divulgado na notícia ainda exige conferência no edital.",
-      "summary": "Prefeitura Municipal de Porto Mauá RS abre concurso para médico veterinário Qconcursos Folha Dirigida",
-      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQakJ0SjY5c2VhRU1aQTdPNEtIVEQ1VHhvVFdYU2lSSF9vLWtvdWhvd2NzSlBfZElBakNidWZYX3FkZEczckcyRW5DTmxqaGRxNmVTUTN0V2FVS19HbWt1XzVVUnNFazRSWlk3VHFzM2dvZEZWbDRTeWNsQlE4NXFvdTdJaFdaT0dMSFZhVVphRmhNUVRaWUYxNlBidHJWNlVhb3BnUU1GNEVFQQ?oc=5",
-      "edital_url": null,
-      "registration_url": null,
-      "published": "2026-12-15"
-    }
-  ],
+  "review": [],
   "stats": {
     "links_oficiais_analisados": 240,
-    "noticias_triadas": 1,
+    "noticias_triadas": 0,
     "destaques": 0,
-    "revisao": 1,
+    "revisao": 0,
     "descartados": 240,
     "falhas": 9
   },
@@ -41,20 +23,20 @@
     "Notícias: HTTPError"
   ],
   "news_diagnostic": {
-    "rss_items": 486,
+    "rss_items": 521,
     "sample_titles": [
-      "Concursos SP - Concursos abertos em São Paulo 2026 - Ache Concursos",
-      "Concurso Jandira Saúde SP: inscrições estão abertas! - Estratégia Concursos",
-      "Praia Grande abre concurso público com salários de até R$ 7,2 mil; confira - G1",
-      "Concursos Saúde 2026: vagas previstas e remunerações atrativas! - Blog Gran Cursos Online",
       "Prefeitura de Praia Grande - SP abre concurso público para diversos cargos - PCI Concursos",
-      "Pilar do Sul - SP abre concurso com 5 vagas - Monster Concursos"
+      "Concurso Prefeitura de Praia Grande-SP 2026 é aberto para todos os níveis - Ache Concursos",
+      "Praia Grande abre concurso público com salários de até R$ 7,2 mil; confira - G1",
+      "Concurso Jandira Saúde SP: inscrições estão abertas! - Estratégia Concursos",
+      "Concursos Saúde 2026: vagas previstas e remunerações atrativas! - Blog Gran Cursos Online",
+      "Concurso Prefeitura de Osasco SP: edital com 107 vagas; até R$ 8,8 mil - Direção Concursos"
     ]
   },
   "diagnostico_descartes": {
-    "cargo_nao_identificado": 140,
-    "sem_contexto_de_concurso_ou_resultado": 78,
-    "lotacao_sem_cidade_permitida": 22
+    "cargo_nao_identificado": 137,
+    "sem_contexto_de_concurso_ou_resultado": 80,
+    "prazo_de_inscricao_nao_identificado": 23
   },
   "limitations": [
     "Automação de triagem; a aprovação depende de leitura do edital.",
