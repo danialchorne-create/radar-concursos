@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T19:51:17.344138+00:00",
+  "updated_at": "2026-12-17T02:10:00.755747+00:00",
   "note": "Fontes oficiais e bancas. As vagas em destaque passaram por validação automatizada; confira edital, cargo, salário, lotação e disponibilidade antes de se inscrever. A coleta não é exaustiva.",
   "items": [],
   "review": [],
@@ -21,19 +21,19 @@
     "FCC - inscrições abertas: SSLError"
   ],
   "news_diagnostic": {
-    "rss_items": 529,
+    "rss_items": 531,
     "sample_titles": [
-      "Praia Grande abre concurso público com salários de até R$ 7,2 mil; confira - G1",
-      "Prefeitura de Praia Grande - SP abre concurso público para diversos cargos - PCI Concursos",
       "Concurso Prefeitura de Praia Grande-SP 2026 é aberto para todos os níveis - Ache Concursos",
+      "Prefeitura de Praia Grande - SP abre concurso público para diversos cargos - PCI Concursos",
+      "Praia Grande abre concurso público com salários de até R$ 7,2 mil; confira - G1",
       "Concursos Saúde 2026: vagas previstas e remunerações atrativas! - Blog Gran Cursos Online",
       "Concurso Prefeitura de Osasco SP: edital com 107 vagas; até R$ 8,8 mil - Direção Concursos",
       "Pilar do Sul - SP abre concurso com 5 vagas - Monster Concursos"
     ]
   },
   "diagnostico_descartes": {
-    "cargo_nao_identificado": 136,
-    "sem_contexto_de_concurso_ou_resultado": 81,
+    "cargo_nao_identificado": 138,
+    "sem_contexto_de_concurso_ou_resultado": 79,
     "prazo_de_inscricao_nao_identificado": 23
   },
   "limitations": [
