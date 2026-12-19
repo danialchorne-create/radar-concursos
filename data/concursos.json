@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T01:07:41.607502+00:00",
+  "updated_at": "2026-12-19T15:26:06.853959+00:00",
   "note": "Fontes oficiais e bancas. As vagas em destaque passaram por validação automatizada; confira edital, cargo, salário, lotação e disponibilidade antes de se inscrever. A coleta não é exaustiva.",
   "items": [],
   "review": [],
@@ -9,7 +9,7 @@
     "destaques": 0,
     "revisao": 0,
     "descartados": 240,
-    "falhas": 7
+    "falhas": 9
   },
   "source_errors": [
     "Vunesp - Direito: HTTPError",
@@ -18,16 +18,18 @@
     "Vunesp - São Paulo: HTTPError",
     "Vunesp - Guarulhos: HTTPError",
     "Vunesp - Osasco: HTTPError",
-    "FCC - inscrições abertas: SSLError"
+    "FCC - inscrições abertas: SSLError",
+    "Notícias: HTTPError",
+    "Notícias: HTTPError"
   ],
   "news_diagnostic": {
-    "rss_items": 547,
+    "rss_items": 522,
     "sample_titles": [
       "Concursos Saúde 2026: vagas previstas e remunerações atrativas! - Blog Gran Cursos Online",
       "Praia Grande abre concurso público com salários de até R$ 7,2 mil; confira - G1",
       "Concurso Prefeitura de Praia Grande-SP 2026 é aberto para todos os níveis - Ache Concursos",
       "São Paulo - Portal Oficial de Franca",
-      "Prefeitura de Praia Grande - SP abre concurso público para diversos cargos - PCI Concursos",
+      "Prefeitura de Corumbataí - SP abre concurso público com salários de até R$ 14.955,58 - PCI Concursos",
       "Concurso Prefeitura de Osasco SP: edital com 107 vagas; até R$ 8,8 mil - Direção Concursos"
     ]
   },
