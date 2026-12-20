@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T00:40:24.640959+00:00",
+  "updated_at": "2026-12-20T15:37:39.507700+00:00",
   "note": "Fontes oficiais e bancas. As vagas em destaque passaram por validação automatizada; confira edital, cargo, salário, lotação e disponibilidade antes de se inscrever. A coleta não é exaustiva.",
   "items": [],
   "review": [
@@ -18,7 +18,7 @@
       "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQakJ0SjY5c2VhRU1aQTdPNEtIVEQ1VHhvVFdYU2lSSF9vLWtvdWhvd2NzSlBfZElBakNidWZYX3FkZEczckcyRW5DTmxqaGRxNmVTUTN0V2FVS19HbWt1XzVVUnNFazRSWlk3VHFzM2dvZEZWbDRTeWNsQlE4NXFvdTdJaFdaT0dMSFZhVVphRmhNUVRaWUYxNlBidHJWNlVhb3BnUU1GNEVFQQ?oc=5",
       "edital_url": null,
       "registration_url": null,
-      "published": "2026-12-19"
+      "published": "2026-12-20"
     }
   ],
   "stats": {
@@ -39,13 +39,13 @@
     "FCC - inscrições abertas: SSLError"
   ],
   "news_diagnostic": {
-    "rss_items": 563,
+    "rss_items": 559,
     "sample_titles": [
       "Concursos Saúde 2026: vagas previstas e remunerações atrativas! - Blog Gran Cursos Online",
-      "São Paulo - Portal Oficial de Franca",
       "Praia Grande abre concurso público com salários de até R$ 7,2 mil; confira - G1",
-      "Concurso Prefeitura de Praia Grande-SP 2026 é aberto para todos os níveis - Ache Concursos",
+      "São Paulo - Portal Oficial de Franca",
       "Prefeitura de Corumbataí - SP abre concurso público com salários de até R$ 14.955,58 - PCI Concursos",
+      "Concurso São Paulo-SP 2026: 1 com inscrições abertas - Ache Concursos",
       "Concurso Prefeitura de Osasco SP: edital com 107 vagas; até R$ 8,8 mil - Direção Concursos"
     ]
   },
