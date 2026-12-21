@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-21T01:03:38.947511+00:00",
+  "updated_at": "2026-12-21T19:45:07.513750+00:00",
   "note": "Fontes oficiais e bancas. As vagas em destaque passaram por validação automatizada; confira edital, cargo, salário, lotação e disponibilidade antes de se inscrever. A coleta não é exaustiva.",
   "items": [],
   "review": [
+    {
+      "id": "41cec00ce52d068f",
+      "title": "FAUSCS de São Caetano do Sul abre processo seletivo para auxiliar de médico veterinário - Qconcursos Folha Dirigida",
+      "organizer": "news.google.com",
+      "area": "Medicina",
+      "salary": null,
+      "deadline": null,
+      "location": "São Caetano do Sul",
+      "location_status": "uncertain",
+      "status": "revisao",
+      "reason": "Notícia/portal de divulgação: conferir edital, inscrições, cargo, salário acima de R$ 15 mil e lotação. Valor salarial divulgado na notícia ainda exige conferência no edital.",
+      "summary": "FAUSCS de São Caetano do Sul abre processo seletivo para auxiliar de médico veterinário Qconcursos Folha Dirigida",
+      "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaE5rYzhOV0gzNm9wb2RPbnZhdWlCVUc0ZDA3SHQ4NTVwbUVzUUVzS3prRi00Nnk1X2xxYWh6ZjlDWm9vWnI1VXp4U211TG9RaTA4b084dmV4YjBDVEJqbHpGdktrYmtfMUxZTXV6MmNMbW5tcHhLaDk3SGVGWGVQdmREeTNuODJWX1VNY2xjZzN1SGYwRTJ6WE5XZzUwNk9tNDRncDhvbFdudV9rTDQ5dzNmdFVpejZaTVE?oc=5",
+      "edital_url": null,
+      "registration_url": null,
+      "published": "2026-12-21"
+    },
     {
       "id": "c15d16107ecd9623",
       "title": "Prefeitura Municipal de Porto Mauá RS abre concurso para médico veterinário - Qconcursos Folha Dirigida",
@@ -18,14 +35,14 @@
       "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQakJ0SjY5c2VhRU1aQTdPNEtIVEQ1VHhvVFdYU2lSSF9vLWtvdWhvd2NzSlBfZElBakNidWZYX3FkZEczckcyRW5DTmxqaGRxNmVTUTN0V2FVS19HbWt1XzVVUnNFazRSWlk3VHFzM2dvZEZWbDRTeWNsQlE4NXFvdTdJaFdaT0dMSFZhVVphRmhNUVRaWUYxNlBidHJWNlVhb3BnUU1GNEVFQQ?oc=5",
       "edital_url": null,
       "registration_url": null,
-      "published": "2026-12-20"
+      "published": "2026-12-21"
     }
   ],
   "stats": {
     "links_oficiais_analisados": 240,
-    "noticias_triadas": 1,
+    "noticias_triadas": 2,
     "destaques": 0,
-    "revisao": 1,
+    "revisao": 2,
     "descartados": 240,
     "falhas": 7
   },
@@ -39,19 +56,19 @@
     "FCC - inscrições abertas: SSLError"
   ],
   "news_diagnostic": {
-    "rss_items": 552,
+    "rss_items": 574,
     "sample_titles": [
       "Concursos Saúde 2026: vagas previstas e remunerações atrativas! - Blog Gran Cursos Online",
-      "Praia Grande abre concurso público com salários de até R$ 7,2 mil; confira - G1",
       "São Paulo - Portal Oficial de Franca",
+      "Praia Grande abre concurso público com salários de até R$ 7,2 mil; confira - G1",
       "Prefeitura de Corumbataí - SP abre concurso público com salários de até R$ 14.955,58 - PCI Concursos",
       "Concurso São Paulo-SP 2026: 1 com inscrições abertas - Ache Concursos",
       "Concurso Prefeitura de Osasco SP: edital com 107 vagas; até R$ 8,8 mil - Direção Concursos"
     ]
   },
   "diagnostico_descartes": {
-    "cargo_nao_identificado": 136,
-    "sem_contexto_de_concurso_ou_resultado": 81,
+    "cargo_nao_identificado": 134,
+    "sem_contexto_de_concurso_ou_resultado": 83,
     "prazo_de_inscricao_nao_identificado": 23
   },
   "limitations": [
