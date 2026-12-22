@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T03:12:39.954241+00:00",
+  "updated_at": "2026-12-22T17:28:52.063114+00:00",
   "note": "Fontes oficiais e bancas. As vagas em destaque passaram por validação automatizada; confira edital, cargo, salário, lotação e disponibilidade antes de se inscrever. A coleta não é exaustiva.",
   "items": [],
   "review": [
@@ -39,19 +39,19 @@
     "FCC - inscrições abertas: SSLError"
   ],
   "news_diagnostic": {
-    "rss_items": 569,
+    "rss_items": 555,
     "sample_titles": [
-      "São Paulo - Portal Oficial de Franca",
+      "Osasco abre concurso público para 107 vagas em diversos cargos - Prefeitura de Osasco",
       "Praia Grande abre concurso público com salários de até R$ 7,2 mil; confira - G1",
+      "São Paulo - Portal Oficial de Franca",
       "Concursos Saúde 2026: vagas previstas e remunerações atrativas! - Blog Gran Cursos Online",
-      "Prefeitura de Corumbataí - SP abre concurso público com salários de até R$ 14.955,58 - PCI Concursos",
-      "Concurso São Paulo-SP 2026: 1 com inscrições abertas - Ache Concursos",
-      "Concurso Prefeitura de Osasco SP: edital com 107 vagas; até R$ 8,8 mil - Direção Concursos"
+      "Concurso Prefeitura de Osasco SP: edital com 107 vagas; até R$ 8,8 mil - Direção Concursos",
+      "Prefeitura de Corumbataí - SP abre concurso público com salários de até R$ 14.955,58 - PCI Concursos"
     ]
   },
   "diagnostico_descartes": {
-    "cargo_nao_identificado": 135,
-    "sem_contexto_de_concurso_ou_resultado": 82,
+    "cargo_nao_identificado": 136,
+    "sem_contexto_de_concurso_ou_resultado": 81,
     "prazo_de_inscricao_nao_identificado": 23
   },
   "limitations": [
