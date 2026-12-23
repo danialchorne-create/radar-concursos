@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T02:03:50.557263+00:00",
+  "updated_at": "2026-12-23T17:09:48.678372+00:00",
   "note": "Fontes oficiais e bancas. As vagas em destaque passaram por validação automatizada; confira edital, cargo, salário, lotação e disponibilidade antes de se inscrever. A coleta não é exaustiva.",
   "items": [],
   "review": [
@@ -18,7 +18,7 @@
       "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQakJ0SjY5c2VhRU1aQTdPNEtIVEQ1VHhvVFdYU2lSSF9vLWtvdWhvd2NzSlBfZElBakNidWZYX3FkZEczckcyRW5DTmxqaGRxNmVTUTN0V2FVS19HbWt1XzVVUnNFazRSWlk3VHFzM2dvZEZWbDRTeWNsQlE4NXFvdTdJaFdaT0dMSFZhVVphRmhNUVRaWUYxNlBidHJWNlVhb3BnUU1GNEVFQQ?oc=5",
       "edital_url": null,
       "registration_url": null,
-      "published": "2026-12-22"
+      "published": "2026-12-23"
     }
   ],
   "stats": {
@@ -39,19 +39,19 @@
     "FCC - inscrições abertas: SSLError"
   ],
   "news_diagnostic": {
-    "rss_items": 557,
+    "rss_items": 541,
     "sample_titles": [
-      "Osasco abre concurso público para 107 vagas em diversos cargos - Prefeitura de Osasco",
       "São Paulo - Portal Oficial de Franca",
-      "Praia Grande abre concurso público com salários de até R$ 7,2 mil; confira - G1",
       "Concursos Saúde 2026: vagas previstas e remunerações atrativas! - Blog Gran Cursos Online",
-      "Prefeitura de Corumbataí - SP abre concurso público com salários de até R$ 14.955,58 - PCI Concursos",
-      "Concurso Prefeitura de Osasco SP: edital com 107 vagas; até R$ 8,8 mil - Direção Concursos"
+      "Concurso Prefeitura de Osasco SP: edital com 107 vagas; até R$ 8,8 mil - Direção Concursos",
+      "Concurso Pilar do Sul SP: inscrições até 28/12 - Monster Concursos",
+      "Concurso São Paulo-SP 2026: 1 com inscrições abertas - Ache Concursos",
+      "Maior cidade do Oeste de SC abre concurso público com salário inicial de até R$ 25,6 mil - G1"
     ]
   },
   "diagnostico_descartes": {
-    "cargo_nao_identificado": 135,
-    "sem_contexto_de_concurso_ou_resultado": 82,
+    "cargo_nao_identificado": 136,
+    "sem_contexto_de_concurso_ou_resultado": 81,
     "prazo_de_inscricao_nao_identificado": 23
   },
   "limitations": [
