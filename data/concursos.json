@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T17:10:23.951506+00:00",
+  "updated_at": "2026-12-26T02:09:56.385689+00:00",
   "note": "Fontes oficiais e bancas. As vagas em destaque passaram por validação automatizada; confira edital, cargo, salário, lotação e disponibilidade antes de se inscrever. A coleta não é exaustiva.",
   "items": [],
   "review": [
@@ -39,14 +39,14 @@
     "FCC - inscrições abertas: SSLError"
   ],
   "news_diagnostic": {
-    "rss_items": 535,
+    "rss_items": 538,
     "sample_titles": [
       "São Paulo - Portal Oficial de Franca",
+      "Concursos Saúde 2026: vagas previstas e remunerações atrativas! - Blog Gran Cursos Online",
       "Concurso Pilar do Sul SP: inscrições até 28/12 - Monster Concursos",
       "Maior cidade do Oeste de SC abre concurso público com salário inicial de até R$ 25,6 mil - G1",
       "Concurso Prefeitura de Gastão Vidigal-SP 2027; veja edital - Ache Concursos",
-      "Prefeitura de Corumbataí - SP abre concurso público com salários de até R$ 14.955,58 - PCI Concursos",
-      "Concurso da Prefeitura de Bauru SP oferece 15 vagas que pagam até R$ 6,1 mil - JC Concursos"
+      "Prefeitura de Corumbataí - SP abre concurso público com salários de até R$ 14.955,58 - PCI Concursos"
     ]
   },
   "diagnostico_descartes": {
