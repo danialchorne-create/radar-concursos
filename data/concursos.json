@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T16:11:14.717099+00:00",
+  "updated_at": "2026-12-27T01:20:12.662571+00:00",
   "note": "Fontes oficiais e bancas. As vagas em destaque passaram por validação automatizada; confira edital, cargo, salário, lotação e disponibilidade antes de se inscrever. A coleta não é exaustiva.",
   "items": [],
   "review": [
@@ -27,7 +27,7 @@
     "destaques": 0,
     "revisao": 1,
     "descartados": 240,
-    "falhas": 17
+    "falhas": 7
   },
   "source_errors": [
     "Vunesp - Direito: HTTPError",
@@ -36,25 +36,17 @@
     "Vunesp - São Paulo: HTTPError",
     "Vunesp - Guarulhos: HTTPError",
     "Vunesp - Osasco: HTTPError",
-    "FCC - inscrições abertas: SSLError",
-    "Notícias: HTTPError",
-    "Notícias: HTTPError",
-    "Notícias: HTTPError",
-    "Notícias: HTTPError",
-    "Notícias: HTTPError",
-    "Notícias: HTTPError",
-    "Notícias: HTTPError",
-    "Notícias: HTTPError"
+    "FCC - inscrições abertas: SSLError"
   ],
   "news_diagnostic": {
-    "rss_items": 274,
+    "rss_items": 525,
     "sample_titles": [
       "São Paulo - Portal Oficial de Franca",
       "Concursos Saúde 2026: vagas previstas e remunerações atrativas! - Blog Gran Cursos Online",
       "Concurso Pilar do Sul SP: inscrições até 28/12 - Monster Concursos",
-      "Prefeitura de Santana de Parnaíba-SP abre 14 vagas de até R$ 15 mil - Ache Concursos",
-      "Edital Concurso Itu SP: 94 vagas e até R$ 18,8 mil - Nova Concursos",
-      "Prefeitura de Itu abre concurso com 94 vagas e salário de até R$ 18 mil; saiba como se inscrever - G1"
+      "Prefeitura de Itu abre concurso com 94 vagas e salário de até R$ 18 mil; saiba como se inscrever - G1",
+      "Concurso Prefeitura de Gastão Vidigal-SP 2027; veja edital - Ache Concursos",
+      "PM - SP: Edital de concurso público oferece 2.000 vagas para Aluno-Soldado - PCI Concursos"
     ]
   },
   "diagnostico_descartes": {
