@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T16:52:58.641459+00:00",
+  "updated_at": "2026-12-28T01:59:50.251392+00:00",
   "note": "Fontes oficiais e bancas. As vagas em destaque passaram por validação automatizada; confira edital, cargo, salário, lotação e disponibilidade antes de se inscrever. A coleta não é exaustiva.",
   "items": [],
   "review": [
@@ -39,7 +39,7 @@
     "FCC - inscrições abertas: SSLError"
   ],
   "news_diagnostic": {
-    "rss_items": 513,
+    "rss_items": 509,
     "sample_titles": [
       "São Paulo - Portal Oficial de Franca",
       "Concursos Saúde 2026: vagas previstas e remunerações atrativas! - Blog Gran Cursos Online",
@@ -50,9 +50,9 @@
     ]
   },
   "diagnostico_descartes": {
-    "cargo_nao_identificado": 134,
+    "cargo_nao_identificado": 133,
     "sem_contexto_de_concurso_ou_resultado": 83,
-    "prazo_de_inscricao_nao_identificado": 23
+    "prazo_de_inscricao_nao_identificado": 24
   },
   "limitations": [
     "Automação de triagem; a aprovação depende de leitura do edital.",
