@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T04:10:30.926132+00:00",
+  "updated_at": "2026-12-29T17:50:30.313041+00:00",
   "note": "Fontes oficiais e bancas. As vagas em destaque passaram por validação automatizada; confira edital, cargo, salário, lotação e disponibilidade antes de se inscrever. A coleta não é exaustiva.",
   "items": [],
   "review": [
@@ -39,14 +39,14 @@
     "FCC - inscrições abertas: SSLError"
   ],
   "news_diagnostic": {
-    "rss_items": 504,
+    "rss_items": 501,
     "sample_titles": [
       "São Paulo - Portal Oficial de Franca",
       "Concursos Saúde 2026: vagas previstas e remunerações atrativas! - Blog Gran Cursos Online",
+      "PM de SP prorroga inscrições para concurso com 2 mil vagas de soldado - agenciasp.sp.gov.br",
       "Concurso Pilar do Sul SP: inscrições até 28/12 - Monster Concursos",
-      "Prefeitura de Santana de Parnaíba-SP abre 14 vagas de até R$ 15 mil - Ache Concursos",
-      "Edital Concurso Itu SP: 94 vagas e até R$ 18,8 mil - Nova Concursos",
-      "Concurso Prefeitura de Tapiraí SP: inscrições encerradas! - Estratégia Concursos"
+      "Concurso Iamspe SP é autorizado para 305 vagas de níveis fundamental, médio e superior - JC Concursos",
+      "FAUSCS - SP abre seleção com 58 vagas para programas de residência médica em diversas especialidades - PCI Concursos"
     ]
   },
   "diagnostico_descartes": {
