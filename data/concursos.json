@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T02:34:35.132489+00:00",
+  "updated_at": "2026-12-30T17:33:34.598000+00:00",
   "note": "Fontes oficiais e bancas. As vagas em destaque passaram por validação automatizada; confira edital, cargo, salário, lotação e disponibilidade antes de se inscrever. A coleta não é exaustiva.",
   "items": [],
   "review": [
@@ -18,7 +18,7 @@
       "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQakJ0SjY5c2VhRU1aQTdPNEtIVEQ1VHhvVFdYU2lSSF9vLWtvdWhvd2NzSlBfZElBakNidWZYX3FkZEczckcyRW5DTmxqaGRxNmVTUTN0V2FVS19HbWt1XzVVUnNFazRSWlk3VHFzM2dvZEZWbDRTeWNsQlE4NXFvdTdJaFdaT0dMSFZhVVphRmhNUVRaWUYxNlBidHJWNlVhb3BnUU1GNEVFQQ?oc=5",
       "edital_url": null,
       "registration_url": null,
-      "published": "2026-12-29"
+      "published": "2026-12-30"
     }
   ],
   "stats": {
@@ -39,19 +39,19 @@
     "FCC - inscrições abertas: SSLError"
   ],
   "news_diagnostic": {
-    "rss_items": 501,
+    "rss_items": 514,
     "sample_titles": [
+      "Concursos SP - Concursos abertos em São Paulo 2026/2027 - Ache Concursos",
       "São Paulo - Portal Oficial de Franca",
-      "Concursos Saúde 2026: vagas previstas e remunerações atrativas! - Blog Gran Cursos Online",
       "PM de SP prorroga inscrições para concurso com 2 mil vagas de soldado - agenciasp.sp.gov.br",
+      "Concursos Saúde 2026: vagas previstas e remunerações atrativas! - Blog Gran Cursos Online",
       "Concurso Pilar do Sul SP: inscrições até 28/12 - Monster Concursos",
-      "PM - SP: Edital de concurso público oferece 2.000 vagas para Aluno-Soldado - PCI Concursos",
-      "Concurso Iamspe SP é autorizado para 305 vagas de níveis fundamental, médio e superior - JC Concursos"
+      "PM - SP: Edital de concurso público oferece 2.000 vagas para Aluno-Soldado - PCI Concursos"
     ]
   },
   "diagnostico_descartes": {
-    "cargo_nao_identificado": 133,
-    "sem_contexto_de_concurso_ou_resultado": 84,
+    "sem_contexto_de_concurso_ou_resultado": 82,
+    "cargo_nao_identificado": 135,
     "prazo_de_inscricao_nao_identificado": 23
   },
   "limitations": [
