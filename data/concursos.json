@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T17:50:30.313041+00:00",
+  "updated_at": "2026-12-30T02:34:35.132489+00:00",
   "note": "Fontes oficiais e bancas. As vagas em destaque passaram por validação automatizada; confira edital, cargo, salário, lotação e disponibilidade antes de se inscrever. A coleta não é exaustiva.",
   "items": [],
   "review": [
@@ -45,14 +45,14 @@
       "Concursos Saúde 2026: vagas previstas e remunerações atrativas! - Blog Gran Cursos Online",
       "PM de SP prorroga inscrições para concurso com 2 mil vagas de soldado - agenciasp.sp.gov.br",
       "Concurso Pilar do Sul SP: inscrições até 28/12 - Monster Concursos",
-      "Concurso Iamspe SP é autorizado para 305 vagas de níveis fundamental, médio e superior - JC Concursos",
-      "FAUSCS - SP abre seleção com 58 vagas para programas de residência médica em diversas especialidades - PCI Concursos"
+      "PM - SP: Edital de concurso público oferece 2.000 vagas para Aluno-Soldado - PCI Concursos",
+      "Concurso Iamspe SP é autorizado para 305 vagas de níveis fundamental, médio e superior - JC Concursos"
     ]
   },
   "diagnostico_descartes": {
-    "cargo_nao_identificado": 131,
-    "sem_contexto_de_concurso_ou_resultado": 85,
-    "prazo_de_inscricao_nao_identificado": 24
+    "cargo_nao_identificado": 133,
+    "sem_contexto_de_concurso_ou_resultado": 84,
+    "prazo_de_inscricao_nao_identificado": 23
   },
   "limitations": [
     "Automação de triagem; a aprovação depende de leitura do edital.",
