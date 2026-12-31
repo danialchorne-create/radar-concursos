@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T17:33:34.598000+00:00",
+  "updated_at": "2026-12-31T02:23:07.406230+00:00",
   "note": "Fontes oficiais e bancas. As vagas em destaque passaram por validação automatizada; confira edital, cargo, salário, lotação e disponibilidade antes de se inscrever. A coleta não é exaustiva.",
   "items": [],
   "review": [
@@ -39,20 +39,20 @@
     "FCC - inscrições abertas: SSLError"
   ],
   "news_diagnostic": {
-    "rss_items": 514,
+    "rss_items": 513,
     "sample_titles": [
       "Concursos SP - Concursos abertos em São Paulo 2026/2027 - Ache Concursos",
       "São Paulo - Portal Oficial de Franca",
       "PM de SP prorroga inscrições para concurso com 2 mil vagas de soldado - agenciasp.sp.gov.br",
-      "Concursos Saúde 2026: vagas previstas e remunerações atrativas! - Blog Gran Cursos Online",
-      "Concurso Pilar do Sul SP: inscrições até 28/12 - Monster Concursos",
-      "PM - SP: Edital de concurso público oferece 2.000 vagas para Aluno-Soldado - PCI Concursos"
+      "PM - SP: Edital de concurso público oferece 2.000 vagas para Aluno-Soldado - PCI Concursos",
+      "Concurso Pref. São Francisco SP: 8 vagas abertas - Monster Concursos",
+      "Concurso da Prefeitura de Bauru SP oferece 15 vagas que pagam até R$ 6,1 mil - JC Concursos"
     ]
   },
   "diagnostico_descartes": {
+    "cargo_nao_identificado": 134,
     "sem_contexto_de_concurso_ou_resultado": 82,
-    "cargo_nao_identificado": 135,
-    "prazo_de_inscricao_nao_identificado": 23
+    "prazo_de_inscricao_nao_identificado": 24
   },
   "limitations": [
     "Automação de triagem; a aprovação depende de leitura do edital.",
