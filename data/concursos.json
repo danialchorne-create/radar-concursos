@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T02:23:07.406230+00:00",
+  "updated_at": "2026-12-31T17:47:08.588378+00:00",
   "note": "Fontes oficiais e bancas. As vagas em destaque passaram por validação automatizada; confira edital, cargo, salário, lotação e disponibilidade antes de se inscrever. A coleta não é exaustiva.",
   "items": [],
   "review": [
@@ -18,7 +18,7 @@
       "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQakJ0SjY5c2VhRU1aQTdPNEtIVEQ1VHhvVFdYU2lSSF9vLWtvdWhvd2NzSlBfZElBakNidWZYX3FkZEczckcyRW5DTmxqaGRxNmVTUTN0V2FVS19HbWt1XzVVUnNFazRSWlk3VHFzM2dvZEZWbDRTeWNsQlE4NXFvdTdJaFdaT0dMSFZhVVphRmhNUVRaWUYxNlBidHJWNlVhb3BnUU1GNEVFQQ?oc=5",
       "edital_url": null,
       "registration_url": null,
-      "published": "2026-12-30"
+      "published": "2026-12-31"
     }
   ],
   "stats": {
@@ -27,7 +27,7 @@
     "destaques": 0,
     "revisao": 1,
     "descartados": 240,
-    "falhas": 7
+    "falhas": 8
   },
   "source_errors": [
     "Vunesp - Direito: HTTPError",
@@ -36,16 +36,17 @@
     "Vunesp - São Paulo: HTTPError",
     "Vunesp - Guarulhos: HTTPError",
     "Vunesp - Osasco: HTTPError",
-    "FCC - inscrições abertas: SSLError"
+    "FCC - inscrições abertas: SSLError",
+    "Notícias: HTTPError"
   ],
   "news_diagnostic": {
-    "rss_items": 513,
+    "rss_items": 484,
     "sample_titles": [
-      "Concursos SP - Concursos abertos em São Paulo 2026/2027 - Ache Concursos",
       "São Paulo - Portal Oficial de Franca",
       "PM de SP prorroga inscrições para concurso com 2 mil vagas de soldado - agenciasp.sp.gov.br",
-      "PM - SP: Edital de concurso público oferece 2.000 vagas para Aluno-Soldado - PCI Concursos",
+      "Prefeitura de Leme - SP abre concurso público com salários de até R$ 13.359,44 - PCI Concursos",
       "Concurso Pref. São Francisco SP: 8 vagas abertas - Monster Concursos",
+      "Concurso Prefeitura de Cruzália SP: edital 57/2026 publicado; inscrições abertas - Estratégia Concursos",
       "Concurso da Prefeitura de Bauru SP oferece 15 vagas que pagam até R$ 6,1 mil - JC Concursos"
     ]
   },
