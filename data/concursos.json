@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T17:47:08.588378+00:00",
+  "updated_at": "2027-01-01T02:35:21.736894+00:00",
   "note": "Fontes oficiais e bancas. As vagas em destaque passaram por validação automatizada; confira edital, cargo, salário, lotação e disponibilidade antes de se inscrever. A coleta não é exaustiva.",
   "items": [],
   "review": [
@@ -27,7 +27,7 @@
     "destaques": 0,
     "revisao": 1,
     "descartados": 240,
-    "falhas": 8
+    "falhas": 7
   },
   "source_errors": [
     "Vunesp - Direito: HTTPError",
@@ -36,23 +36,22 @@
     "Vunesp - São Paulo: HTTPError",
     "Vunesp - Guarulhos: HTTPError",
     "Vunesp - Osasco: HTTPError",
-    "FCC - inscrições abertas: SSLError",
-    "Notícias: HTTPError"
+    "FCC - inscrições abertas: SSLError"
   ],
   "news_diagnostic": {
-    "rss_items": 484,
+    "rss_items": 513,
     "sample_titles": [
       "São Paulo - Portal Oficial de Franca",
       "PM de SP prorroga inscrições para concurso com 2 mil vagas de soldado - agenciasp.sp.gov.br",
       "Prefeitura de Leme - SP abre concurso público com salários de até R$ 13.359,44 - PCI Concursos",
       "Concurso Pref. São Francisco SP: 8 vagas abertas - Monster Concursos",
       "Concurso Prefeitura de Cruzália SP: edital 57/2026 publicado; inscrições abertas - Estratégia Concursos",
-      "Concurso da Prefeitura de Bauru SP oferece 15 vagas que pagam até R$ 6,1 mil - JC Concursos"
+      "Concurso Câmara de Taboão da Serra-SP lança edital com 21 vagas imediatas - Ache Concursos"
     ]
   },
   "diagnostico_descartes": {
-    "cargo_nao_identificado": 134,
     "sem_contexto_de_concurso_ou_resultado": 82,
+    "cargo_nao_identificado": 134,
     "prazo_de_inscricao_nao_identificado": 24
   },
   "limitations": [
