@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T18:03:12.420998+00:00",
+  "updated_at": "2027-01-02T02:33:36.206879+00:00",
   "note": "Fontes oficiais e bancas. As vagas em destaque passaram por validação automatizada; confira edital, cargo, salário, lotação e disponibilidade antes de se inscrever. A coleta não é exaustiva.",
   "items": [],
   "review": [
@@ -39,14 +39,14 @@
     "FCC - inscrições abertas: SSLError"
   ],
   "news_diagnostic": {
-    "rss_items": 510,
+    "rss_items": 526,
     "sample_titles": [
       "Concursos SP - Concursos abertos em São Paulo 2027 - Ache Concursos",
       "São Paulo - Portal Oficial de Franca",
       "PM de SP prorroga inscrições para concurso com 2 mil vagas de soldado - agenciasp.sp.gov.br",
       "Concursos Saúde 2026: vagas previstas e remunerações atrativas! - Blog Gran Cursos Online",
-      "Prefeitura de Leme - SP abre concurso público com salários de até R$ 13.359,44 - PCI Concursos",
-      "Concurso Pref. São Francisco SP: 8 vagas abertas - Monster Concursos"
+      "Inscrições para concurso do Hospital de Bocaiuva com 183 vagas terminam nesta segunda-feira - G1",
+      "Prefeitura de Leme - SP abre concurso público com salários de até R$ 13.359,44 - PCI Concursos"
     ]
   },
   "diagnostico_descartes": {
